@@ -19,7 +19,7 @@
                 Background="#1400B4D8" />
 
         <!-- Shrinking countdown bar along the top edge -->
-        <Border Height="4"
+        <Border Height="6"
                 VerticalAlignment="Top"
                 HorizontalAlignment="Left"
                 Background="#FF00E5FF"
