@@ -13,7 +13,7 @@ The tray icon shows up as a move icon (4 arrows)
 <img width="102" height="97" alt="image" src="https://github.com/user-attachments/assets/22da19b8-4683-4405-8cf2-ec9de2b9821e" />
 
 ## Settings
-The settings are shown below and are pretty straightforward, except for the checkbox. That will allow the program to move a window even if the cursor is over the window area. If you move your cursor in the last 25% of the progress bar time, it will still abort the move, to prevent mis-clicks or drags. Currently, the default move distance is 20px, but I am strongly considering changing the default to 150px to make the move more effective for windows with large toolbar areas like browsers or MS Office apps.
+The settings are shown below and are pretty straightforward, except for the checkbox. That will allow the program to move a window even if the cursor is over the window area. If you move your cursor in the last 25% of the progress bar time, it will still abort the move, to prevent mis-clicks or drags. Currently, the default move distance is 150px to make the move effective for windows with large toolbar areas like browsers or MS Office apps.
 
 <img width="372" height="289" alt="image" src="https://github.com/user-attachments/assets/aae0be8c-6f89-45a4-89eb-d7e7cefe428a" />
 
