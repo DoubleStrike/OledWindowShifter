@@ -40,7 +40,16 @@ public partial class SettingsWindow : Window {
         Focus();
     }
 
-    private void Save_Click(object sender, RoutedEventArgs e) {
+    private void Defaults_Click(object sender, RoutedEventArgs e) {
+        AppSettings DefaultSettings = new AppSettings();
+        IntervalBox.Text = DefaultSettings.ShiftIntervalSeconds.ToString();
+        WarningBox.Text = DefaultSettings.WarningSeconds.ToString();
+        ShiftPixelsBox.Text = DefaultSettings.MaxShiftPixels.ToString();
+        AnimDurationBox.Text = DefaultSettings.AnimationDurationMs.ToString();
+        AllowStationaryCursorCheck.IsChecked = DefaultSettings.AllowShiftUnderStationaryCursor;
+    }
+
+    private void OK_Click(object sender, RoutedEventArgs e) {
         if (!int.TryParse(IntervalBox.Text, out int interval) ||
             !int.TryParse(WarningBox.Text, out int warning) ||
             !int.TryParse(ShiftPixelsBox.Text, out int shiftPixels) ||
