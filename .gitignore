@@ -4,6 +4,9 @@
 *.userosscache
 *.sln.docstates
 
+## Documentation folder
+doc/
+
 ## Build results
 [Dd]ebug/
 [Rr]elease/
