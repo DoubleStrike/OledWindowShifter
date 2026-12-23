@@ -10,17 +10,18 @@ https://dotnet.microsoft.com/en-us/download/dotnet/10.0
 ## Tray icon
 The tray icon shows up as a move icon (4 arrows)
 
-<img width="102" height="97" alt="image" src="https://github.com/user-attachments/assets/22da19b8-4683-4405-8cf2-ec9de2b9821e" />
+<img width="102" height="97" alt="tray icon - 4 arrows" src="https://github.com/user-attachments/assets/22da19b8-4683-4405-8cf2-ec9de2b9821e" />
 
 ## Settings
 The settings are shown below and are pretty straightforward, except for the checkbox. That will allow the program to move a window even if the cursor is over the window area. If you move your cursor in the last 25% of the progress bar time, it will still abort the move, to prevent mis-clicks or drags. Currently, the default move distance is 150px to make the move effective for windows with large toolbar areas like browsers or MS Office apps.
 
-<img width="372" height="289" alt="image" src="https://github.com/user-attachments/assets/aae0be8c-6f89-45a4-89eb-d7e7cefe428a" />
+<img width="346" height="271" alt="settings screen" src="https://github.com/user-attachments/assets/b22fc0e8-debd-4b08-ae25-df8808eab6de" />
+
 
 ## Example overlay
 As shown below, an overlay appears above any window about to move. A progress bar is at the top edge and counts down before the move, to give you advance warning. If your cursor enters the window or moves within it while that progress bar is counting down, it will abort that move and go on to the next window.
 
-<img width="3176" height="1773" alt="image" src="https://github.com/user-attachments/assets/ce38a7fb-3d1f-42e1-bffa-b76960d1eb78" />
+<img width="3176" height="1773" alt="window overlay" src="https://github.com/user-attachments/assets/ce38a7fb-3d1f-42e1-bffa-b76960d1eb78" />
 
 ## Project File Structure (for dev types)
 
